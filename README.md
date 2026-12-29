@@ -64,31 +64,38 @@ I'm **Rohit Kumar Mamidipalli**, a Software Engineer and Full Stack Developer ba
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">01. AI Resume Analyzer</h3>
+      <h3 align="center">
+        <a href="https://github.com/rohitmamidipalli003/AI-Resume-Analyzer">AI Resume Analyzer</a>
+      </h3>
       <p align="center">
-        <a href="https://github.com/rohitmamidipalli003/AI-Resume-Analyzer">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohitmamidipalli003&repo=AI-Resume-Analyzer&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" alt="AI Resume Analyzer Repository Card" />
-        </a>
-      </p>
-      <p align="center">
-        <strong>Tech:</strong> Python · NLP · AI
+        <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
+        <img src="https://img.shields.io/badge/NLP-1D4ED8?style=flat-square&logoColor=white" alt="NLP" />
+        <img src="https://img.shields.io/badge/AI-0F172A?style=flat-square&logoColor=38BDF8" alt="AI" />
       </p>
       <p>
-        Python-based AI application that parses resumes, extracts relevant keywords, categorizes them into industry sectors, and provides actionable recommendations.
+        Python-based AI application that parses resume information, extracts relevant keywords, categorizes them into industry sectors, and provides actionable recommendations.
+      </p>
+      <p align="center">
+        <a href="https://github.com/rohitmamidipalli003/AI-Resume-Analyzer">
+          <img src="https://img.shields.io/badge/View%20Repository-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="View AI Resume Analyzer Repository" />
+        </a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">02. Rohit Portfolio</h3>
+      <h3 align="center">
+        <a href="https://github.com/rohitmamidipalli003/rohit-portfolio">Rohit Portfolio</a>
+      </h3>
       <p align="center">
-        <a href="https://github.com/rohitmamidipalli003/rohit-portfolio">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohitmamidipalli003&repo=rohit-portfolio&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" alt="Rohit Portfolio Repository Card" />
-        </a>
-      </p>
-      <p align="center">
-        <strong>Tech:</strong> TypeScript · Web Development
+        <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Web%20Development-1D4ED8?style=flat-square&logoColor=white" alt="Web Development" />
       </p>
       <p>
         Personal developer portfolio website built with TypeScript to showcase engineering projects, technical skills, and professional experience.
+      </p>
+      <p align="center">
+        <a href="https://github.com/rohitmamidipalli003/rohit-portfolio">
+          <img src="https://img.shields.io/badge/View%20Repository-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="View Rohit Portfolio Repository" />
+        </a>
       </p>
     </td>
   </tr>
@@ -102,22 +109,12 @@ I'm **Rohit Kumar Mamidipalli**, a Software Engineer and Full Stack Developer ba
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rohitmamidipalli003&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&rank_icon=github" alt="GitHub Stats" />
-<img width="49%" src="https://streak-stats.demolab.com?user=rohitmamidipalli003&theme=tokyonight&hide_border=true&background=0F172A&stroke=1D4ED8&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak Stats" />
+<img width="65%" src="https://streak-stats.demolab.com?user=rohitmamidipalli003&theme=tokyonight&hide_border=true&background=0F172A&stroke=1D4ED8&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak Stats" />
 
 <br/><br/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitmamidipalli003&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0&langs_count=8" alt="Most Used Languages" />
-
-</div>
-
----
-
-## GitHub Achievements
-
-<div align="center">
-
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=rohitmamidipalli003&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=4" alt="GitHub Trophies" />
+<img src="https://img.shields.io/github/followers/rohitmamidipalli003?label=Followers&style=for-the-badge&color=1D4ED8&labelColor=0F172A&logo=github&logoColor=38BDF8" alt="GitHub Followers" />
+<img src="https://img.shields.io/github/stars/rohitmamidipalli003?label=Total%20Stars&style=for-the-badge&color=1D4ED8&labelColor=0F172A&logo=github&logoColor=38BDF8" alt="GitHub Stars" />
 
 </div>
 
