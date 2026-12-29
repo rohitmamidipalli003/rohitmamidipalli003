@@ -49,6 +49,16 @@ I'm **Rohit Kumar Mamidipalli**, an **Aspiring Full Stack Developer** and **Entr
 
 ---
 
+## 🌐 My Portfolio
+
+Explore my personal portfolio to learn more about my skills, projects, technical experience and software development journey.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-orange?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rohithkumar-com.netlify.app/)
+
+🚀 **Live Portfolio:** https://rohithkumar-com.netlify.app/
+
+---
+
 ## 💼 Open to Opportunities
 
 I am a fresher actively looking for entry-level software development roles where I can apply my full-stack skills and continue learning:
