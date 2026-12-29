@@ -5,12 +5,19 @@
 <div align="center">
 
 <!-- ANIMATED HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=210&section=header&text=ROHIT%20KUMAR%20MAMIDIPALLI&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=16&animation=fadeIn" alt="Rohit Kumar Mamidipalli Hero Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=210&section=header&text=ROHIT%20KUMAR%20MAMIDIPALLI&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Full%20Stack%20Developer%20%7C%20Entry-Level%20Software%20Engineer&descAlignY=58&descSize=16&animation=fadeIn" alt="Rohit Kumar Mamidipalli Hero Banner" />
 
 <!-- TYPING SVG ANIMATION -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+Full+Stack+Developer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Digital+Products;Based+in+Hyderabad%2C+India" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Aspiring+Full+Stack+Developer;Entry-Level+Software+Engineer;Python+Developer;React+%26+Next.js+Developer;Actively+Seeking+Opportunities" alt="Typing Animation" />
 
 <br/>
+
+<!-- OPEN TO OPPORTUNITIES BADGE -->
+<a href="https://www.linkedin.com/in/rohit-mamidipalli/">
+  <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20OPEN%20TO%20OPPORTUNITIES-Entry--Level%20Roles-10B981?style=for-the-badge" alt="Open to Opportunities" />
+</a>
+
+<br/><br/>
 
 <!-- SOCIAL & PROFILE BADGES -->
 <a href="https://www.linkedin.com/in/rohit-mamidipalli/">
@@ -32,12 +39,26 @@
 
 ## About Me
 
-I'm **Rohit Kumar Mamidipalli**, a Software Engineer and Full Stack Developer based in **Hyderabad, India**, focused on designing and building scalable, maintainable web applications.
+I'm **Rohit Kumar Mamidipalli**, an **Aspiring Full Stack Developer** and **Entry-Level Software Engineer** based in **Hyderabad, India**, actively seeking my first full-time software engineering opportunity.
 
-- **Full Stack Engineering:** Developing end-to-end web applications across modern frontend frameworks and backend services.
-- **Problem Solving:** Writing clean, efficient code with a focus on performance, reliability, and user experience.
-- **Continuous Learning:** Exploring modern web architecture, AI/NLP integrations, and developer tooling.
-- **Collaboration:** Open to impactful engineering opportunities, open-source contributions, and technical collaboration.
+- **Passion for Software Development:** Enjoy turning ideas into clean, functional web applications from the ground up.
+- **Practical Project Experience:** Built real-world projects using Python, TypeScript, React, Next.js, Node.js, and relational databases.
+- **Problem-Solving Mindset:** Focused on writing readable, maintainable code and breaking down complex problems step by step.
+- **Continuous Learning:** Eager to learn modern engineering best practices, receive feedback, and grow rapidly.
+- **Team-Oriented:** Enthusiastic about collaborating with engineering teams and contributing meaningfully from day one.
+
+---
+
+## 💼 Open to Opportunities
+
+I am a fresher actively looking for entry-level software development roles where I can apply my full-stack skills and continue learning:
+
+- **Entry-Level Software Developer**
+- **Junior Full Stack Developer**
+- **Graduate Engineer Trainee**
+- **Software Engineering Intern**
+
+> **Recruiters & Hiring Managers:** I would love to connect and discuss how I can contribute to your engineering team. Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/rohit-mamidipalli/) or explore my repositories on [GitHub](https://github.com/rohitmamidipalli003).
 
 ---
 
