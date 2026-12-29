@@ -19,12 +19,19 @@
 
 <br/><br/>
 
+<!-- PORTFOLIO BADGE -->
+<a href="https://rohithkumar-com.netlify.app/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Portfolio-f97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Portfolio" />
+</a>
+
+<br/><br/>
+
 <!-- SOCIAL & PROFILE BADGES -->
-<a href="https://www.linkedin.com/in/rohit-mamidipalli/">
+<a href="https://www.linkedin.com/in/rohit-mamidipalli/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://github.com/rohitmamidipalli003">
-  <img src="https://img.shields.io/badge/GitHub-Follow-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
+<a href="https://github.com/rohitmamidipalli003" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 <img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-1D4ED8?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: Hyderabad, India" />
 
